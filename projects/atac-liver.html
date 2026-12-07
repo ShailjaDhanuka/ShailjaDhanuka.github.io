@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mouse&ndash;human liver regulatory landscape &middot; Shailja Dhanuka</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="back"><a href="../index.html#projects">&larr; Shailja Dhanuka</a></p>
+<h1>Mouse&ndash;human liver regulatory landscape</h1>
+<div class="rule"></div>
+<p class="tags">ATAC-seq &middot; comparative genomics &middot; halLiftover, HALPER, bedtools, rGREAT, HOMER &middot; team project, Bioinformatics Data Integration Practicum, CMU, Spring 2026</p>
+<h2>The question</h2>
+<p>Mice are the standard stand-in for human liver biology. But how much of the DNA that switches liver genes on and off is actually the same in both species? We built <strong>ATACer</strong>, a one-command pipeline that maps open chromatin between mouse and human, sorts regions into promoters and enhancers, and asks what each group controls.</p>
+<h2>Results</h2>
+<figure>
+  <img src="../img/atac-peaks.png" alt="Bar chart of open chromatin peaks by category" loading="lazy">
+  <figcaption><b>Only about a quarter of open liver regions are shared.</b> Of roughly 129,000 human and 133,000 mouse peaks, just 27&ndash;29% are open in both species. The rest are species-specific or have no matching DNA at all.</figcaption>
+</figure>
+<figure>
+  <img src="../img/atac-promoter-enhancer.png" alt="Bar chart of promoters versus enhancers in shared and unique regions" loading="lazy">
+  <figcaption><b>Promoters are conserved; enhancers are where species differ.</b> Shared regions are mostly promoters, while species-specific regions are overwhelmingly enhancers.</figcaption>
+</figure>
+<figure>
+  <img src="../img/atac-go-shared.png" alt="Top enriched biological processes for shared regions" loading="lazy">
+  <figcaption><b>The shared regions run the liver&rsquo;s core jobs.</b> They are enriched for lipoprotein assembly, gluconeogenesis and glucose metabolism, the functions a liver can&rsquo;t do without.</figcaption>
+</figure>
+<p class="meta" style="margin-top:20px">Figures from the repository&rsquo;s sample outputs. The last chart is re-plotted from the pipeline summary so its labels are readable.</p>
+<a class="button" href="https://github.com/ShailjaDhanuka/Mouse-Human-Liver-Regulatory-Landscape-ATAC-seq-analysis-">See the code on GitHub &rarr;</a>
+<hr>
+<footer><a href="../index.html">Back to home</a></footer>
+</main>
+</body>
+</html>

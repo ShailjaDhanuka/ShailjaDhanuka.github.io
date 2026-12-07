@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A neural network from scratch &middot; Shailja Dhanuka</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="back"><a href="../index.html#projects">&larr; Shailja Dhanuka</a></p>
+<h1>A neural network from scratch</h1>
+<div class="rule"></div>
+<p class="tags">NumPy &middot; backpropagation &middot; PyTorch &middot; Neural Networks &amp; Deep Learning for Scientists, CMU, Spring 2026</p>
+<h2>The question</h2>
+<p>Libraries hide the maths. To be sure I understood what happens inside a network, I wrote every piece of a small one by hand in NumPy: linear layers, ReLU, softmax and cross-entropy, each with its own forward and backward pass. Then I checked it against the same network built in PyTorch.</p>
+<h2>Results</h2>
+<figure>
+  <img src="../img/mlp-loss.png" alt="Training and test loss over 500 epochs" loading="lazy">
+  <figcaption><b>The hand-written network learns smoothly.</b> Loss drops quickly in the first few dozen epochs and then levels off, with train and test staying close together.</figcaption>
+</figure>
+<figure>
+  <img src="../img/mlp-accuracy.png" alt="Training and test accuracy over 500 epochs" loading="lazy">
+  <figcaption><b>It reaches 87% test accuracy, matching the PyTorch version.</b> This confirms the hand-derived gradients are correct.</figcaption>
+</figure>
+<a class="button" href="https://github.com/ShailjaDhanuka/Neural_Networks_and_Deep_Learning">See the code on GitHub &rarr;</a>
+<hr>
+<footer><a href="../index.html">Back to home</a></footer>
+</main>
+</body>
+</html>
