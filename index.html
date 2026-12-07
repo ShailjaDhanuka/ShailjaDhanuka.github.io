@@ -53,19 +53,67 @@
 <p>I characterised thermostable Cas12a variants and prototyped a one-pot isothermal DNA test without a thermocycler. The mutants were not ideal, but could potentially work in low-resource clinics.</p>
 
 <h2 id="projects">Projects</h2>
-<p>Click a project to see the results.</p>
-<a class="card" href="projects/atac-liver.html"><strong>Mouse&ndash;human liver regulatory landscape <i>&rarr;</i></strong><span>ATAC-seq &middot; how much of the liver's gene-switching DNA is shared across species?</span></a>
-<a class="card" href="projects/coregulation.html"><strong>Gene co-regulation networks from single-cell data <i>&rarr;</i></strong><span>scRNA-seq &middot; WGCNA &middot; finding gene modules linked to symptoms</span></a>
-<a class="card" href="projects/rna-classification.html"><strong>Classifying RNA sequences with DNABERT <i>&rarr;</i></strong><span>Transformers &middot; why order in a sequence matters</span></a>
-<a class="card" href="projects/mlp-from-scratch.html"><strong>A neural network from scratch <i>&rarr;</i></strong><span>NumPy &middot; backpropagation written by hand, checked against PyTorch</span></a>
+<p class="intro">Click a project to see the results.</p>
 
-<h3>Also (private projects that I can't share)</h3>
-<ul>
-  <li><strong>Causal gene regulation from paired scRNA-seq + scATAC-seq.</strong> Learning directed (Causal) regulatory graphs that link transcription factors, enhancers and target genes.</li>
-  <li><strong>TuneDiMA.</strong> Pairing a chemistry-aware graph neural network with a diffusion protein model so that generated kinase structures stay chemically plausible.</li>
-  <li><strong>Chandipura virus transmission.</strong> SEIR-SEI models of a high-mortality virus endemic to India, testing how vector control changes outbreaks.</li>
-  <li><strong><a href="https://2023.igem.wiki/vitvellore">PETrify</a>, iGEM Gold Medal (2023).</strong> Engineering enzymes to break down PET plastic, spanning cloning, molecular docking and talking with experts about the problem.</li>
-</ul>
+<div class="grid">
+  <a class="tile" href="projects/atac-liver.html">
+    <img src="img/thumb-atac.jpg" alt="" loading="lazy">
+    <div class="tile-body">
+      <strong>Mouse&ndash;human liver regulatory landscape</strong>
+      <p>Only about a quarter of open liver DNA is shared between the two species, and most of what&rsquo;s shared is promoters.</p>
+      <span class="tags">ATAC-seq &middot; comparative genomics</span>
+    </div>
+  </a>
+  <a class="tile" href="projects/coregulation.html">
+    <img src="img/thumb-coreg.jpg" alt="" loading="lazy">
+    <div class="tile-body">
+      <strong>Gene co-regulation networks</strong>
+      <p>Co-expression networks from single-cell data. One module of 76 genes tracked symptom status.</p>
+      <span class="tags">scRNA-seq &middot; WGCNA &middot; VIPER</span>
+    </div>
+  </a>
+  <a class="tile" href="projects/rna-classification.html">
+    <img src="img/thumb-rna.jpg" alt="" loading="lazy">
+    <div class="tile-body">
+      <strong>Classifying RNA with DNABERT</strong>
+      <p>Fine-tuned a DNA language model to sort RNA types. 97.7% accuracy on held-out sequences.</p>
+      <span class="tags">Transformers &middot; PyTorch</span>
+    </div>
+  </a>
+  <a class="tile plain" href="projects/mlp-from-scratch.html">
+    <svg class="sketch" viewBox="0 0 500 250" role="img" aria-label="Sketch of a small neural network"><g stroke="#55606B" stroke-opacity=".3" stroke-width="1.3"><line x1="70" y1="77" x2="190" y2="53"/><line x1="70" y1="77" x2="190" y2="101"/><line x1="70" y1="77" x2="190" y2="149"/><line x1="70" y1="77" x2="190" y2="197"/><line x1="70" y1="125" x2="190" y2="53"/><line x1="70" y1="125" x2="190" y2="101"/><line x1="70" y1="125" x2="190" y2="149"/><line x1="70" y1="125" x2="190" y2="197"/><line x1="70" y1="173" x2="190" y2="53"/><line x1="70" y1="173" x2="190" y2="101"/><line x1="70" y1="173" x2="190" y2="149"/><line x1="70" y1="173" x2="190" y2="197"/><line x1="190" y1="53" x2="310" y2="53"/><line x1="190" y1="53" x2="310" y2="101"/><line x1="190" y1="53" x2="310" y2="149"/><line x1="190" y1="53" x2="310" y2="197"/><line x1="190" y1="101" x2="310" y2="53"/><line x1="190" y1="101" x2="310" y2="101"/><line x1="190" y1="101" x2="310" y2="149"/><line x1="190" y1="101" x2="310" y2="197"/><line x1="190" y1="149" x2="310" y2="53"/><line x1="190" y1="149" x2="310" y2="101"/><line x1="190" y1="149" x2="310" y2="149"/><line x1="190" y1="149" x2="310" y2="197"/><line x1="190" y1="197" x2="310" y2="53"/><line x1="190" y1="197" x2="310" y2="101"/><line x1="190" y1="197" x2="310" y2="149"/><line x1="190" y1="197" x2="310" y2="197"/><line x1="310" y1="53" x2="430" y2="101"/><line x1="310" y1="53" x2="430" y2="149"/><line x1="310" y1="101" x2="430" y2="101"/><line x1="310" y1="101" x2="430" y2="149"/><line x1="310" y1="149" x2="430" y2="101"/><line x1="310" y1="149" x2="430" y2="149"/><line x1="310" y1="197" x2="430" y2="101"/><line x1="310" y1="197" x2="430" y2="149"/></g><g fill="#fff" stroke="#55606B" stroke-width="2"><circle cx="70" cy="77" r="11"/><circle cx="70" cy="125" r="11"/><circle cx="70" cy="173" r="11"/><circle cx="190" cy="53" r="11"/><circle cx="190" cy="101" r="11"/><circle cx="190" cy="149" r="11"/><circle cx="190" cy="197" r="11"/><circle cx="310" cy="53" r="11"/><circle cx="310" cy="101" r="11"/><circle cx="310" cy="149" r="11"/><circle cx="310" cy="197" r="11"/><circle cx="430" cy="101" r="11"/><circle cx="430" cy="149" r="11"/></g></svg>
+    <div class="tile-body">
+      <strong>A neural network from scratch</strong>
+      <p>From wet-bench work to my first MLP, written by hand.</p>
+      <span class="tags">NumPy &middot; PyTorch</span>
+    </div>
+  </a>
+  <a class="tile wide" href="https://2023.igem.wiki/vitvellore">
+    <svg class="sketch" viewBox="5 58 490 180" role="img" aria-label="PET is broken down by FAST-PETase into MHET and BHET, then by MHETase into terephthalic acid and ethylene glycol">
+      <g font-family="-apple-system,Segoe UI,Arial,sans-serif" font-size="18" fill="#1C2733" text-anchor="middle">
+        <rect x="18" y="98" width="92" height="54" rx="27" fill="#fff" stroke="#55606B" stroke-width="2"/><text x="64" y="132">PET</text>
+        <rect x="178" y="98" width="144" height="54" rx="27" fill="#fff" stroke="#55606B" stroke-width="2"/><text x="250" y="132">MHET + BHET</text>
+        <rect x="390" y="78" width="96" height="40" rx="20" fill="#fff" stroke="#55606B" stroke-width="2"/><text x="438" y="104" font-size="17">TPA</text>
+        <rect x="390" y="132" width="96" height="40" rx="20" fill="#fff" stroke="#55606B" stroke-width="2"/><text x="438" y="158" font-size="17">EG</text>
+      </g>
+      <g stroke="#55606B" stroke-width="2" fill="none"><path d="M112 125H170"/><path d="M162 118l9 7-9 7"/><path d="M324 125H352C366 125 366 98 382 98"/><path d="M352 125C366 125 366 152 382 152"/><path d="M374 92l9 6-9 6M374 146l9 6-9 6"/></g>
+      <g font-family="-apple-system,Segoe UI,Arial,sans-serif" font-size="14" fill="#55606B" text-anchor="middle"><text x="141" y="88">FAST-PETase</text><text x="356" y="72">MHETase</text></g>
+      <text x="250" y="222" font-family="-apple-system,Segoe UI,Arial,sans-serif" font-size="14" fill="#55606B" text-anchor="middle">Both enzymes from Ideonella sakaiensis, expressed in E. coli</text>
+    </svg>
+    <div class="tile-body">
+      <strong>PETrify, iGEM 2023</strong>
+      <p>Two enzymes to break PET plastic back into its building blocks. Our team won a Gold medal and a Best Sustainable Development nomination.</p>
+      <span class="tags">Team project &middot; cloning &middot; qPCR &middot; docking &middot; wiki &nearr;</span>
+    </div>
+  </a>
+</div>
+
+<h3 class="sub">Also (private projects that I can't share)</h3>
+<div class="mini-grid">
+  <div class="mini"><strong>Causal gene regulation from paired scRNA-seq + scATAC-seq.</strong><p>Learning directed (Causal) regulatory graphs that link transcription factors, enhancers and target genes.</p></div>
+  <div class="mini"><strong>TuneDiMA.</strong><p>Pairing a chemistry-aware graph neural network with a diffusion protein model so that generated kinase structures stay chemically plausible.</p></div>
+  <div class="mini"><strong>Chandipura virus transmission.</strong><p>SEIR-SEI models of a high-mortality virus endemic to India, testing how vector control changes outbreaks.</p></div>
+</div>
 
 <h3><strong>Industry</strong></h3>
 <h3>GlaxoSmithKline (GSK)</h3>
