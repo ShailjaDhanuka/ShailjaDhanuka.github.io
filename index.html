@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shailja Dhanuka</title>
+<meta name="description" content="Shailja Dhanuka — computational biologist working on multimodal diagnostics, single-cell and spatial omics, and precision health.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+
+<header>
+  <img src="shailja.jpg" alt="Photo of Shailja Dhanuka">
+  <div>
+    <h1>Shailja Dhanuka</h1>
+    <div class="rule"></div>
+    <div class="pron">she/her &middot; Pittsburgh, PA</div>
+  </div>
+</header>
+
+<p class="lede">I'm a computational biologist working on <strong>multimodal diagnostics</strong>: bringing together single-cell, spatial and clinical data to understand how disease develops, and to build tools that catch it earlier, for people wherever they live.</p>
+
+<p class="now"><b>Currently</b> &mdash; M.S. in Quantitative Biology &amp; Bioinformatics at Carnegie Mellon, researching in the Lugo-Martinez Lab, and applying to PhD programs.</p>
+
+<nav>
+  <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#building">Entrepreneurship</a><a href="#contact">Contact</a>
+</nav>
+
+<h2 id="about">About</h2>
+<p>I didn't always plan to be a scientist. I grew up painting and sketching with my mother, who is an artist, and assumed I'd become a designer. What changed my mind was seeing, again and again, what late detection and misdiagnosis cost people in India, where patients far outnumber doctors and most doctors are in cities.</p>
+<p>I'm the first person in a business family to go into science, and I grew up hearing two questions: <em>is this a problem worth solving, and who does it serve?</em> I still ask both about every project.</p>
+<p>I started at the wet bench, in biotechnology, cloning, enzyme assays and diagnostics. There I kept running into the limits of testing everything by hand, which pulled me toward computation. Now I build models that learn from biological data, and I still think of research the way I think of painting: you try something, step back, look honestly, and try again.</p>
+
+<h2 id="research">Research</h2>
+<p>My central question is how to combine different kinds of biological and health data (gene expression, chromatin, tissue context, immune receptors, health records) into models of how disease changes over time. Just as important, I want those models to stay useful outside the research hospital they were built in.</p>
+
+<h3>Hierarchical graph models for spatial transcriptomics</h3>
+<p class="meta">Carnegie Mellon &middot; Lugo-Martinez Lab &middot; 2025&ndash;present &middot; co-leading</p>
+<p>Single-cell data loses where a cell sat in its tissue. We represent cells as nodes in a spatial neighbour graph and learn at three levels (cell, niche and patient) to find disease-associated states across individuals, without washing out rare but informative cells.</p>
+
+<h3>Tumour-reactive vs. bystander CD8 T cells</h3>
+<p class="meta">with Dr. Christoph Wülfing (University of Bristol) &middot; scRNA-seq + TCR-seq</p>
+<p>Existing methods define tumour-reactive T cells and measure their activation using the same signal, which is circular. I built a two-stage framework that separates the two steps. Training on the most representative cell states improved classification AUC by 11%, and more bystander cells meant weaker tumour-reactive activity.</p>
+<p class="meta">Manuscript: &ldquo;Suppression of cytotoxic T cell-mediated tumor cell killing by bystander cells&rdquo; &mdash; in preparation, final revision.</p>
+
+<h3>Senescence in human lung tissue</h3>
+<p class="meta">with Dr. Melanie Königshoff &middot; snRNA-seq &middot; presented at the SenNet consortium</p>
+<p>Using donor-aware pseudobulk models, I found cell-type- and inducer-specific senescence responses in precision-cut lung slices. This narrows down candidate targets for COPD and IPF. I also extended the analysis to NASA's RR-6 spaceflight RNA-seq data.</p>
+
+<h3>Earlier: diagnostics at the bench</h3>
+<p class="meta">Australian National University &middot; Future Research Talent fellow &middot; 2024</p>
+<p>I characterised thermostable Cas12a variants and prototyped a one-pot isothermal DNA test that needs no thermocycler, the kind of assay that could work in low-resource clinics.</p>
+
+<h2 id="projects">Projects</h2>
+<p>Click a project to see the results.</p>
+<a class="card" href="projects/atac-liver.html"><strong>Mouse&ndash;human liver regulatory landscape <i>&rarr;</i></strong><span>ATAC-seq &middot; how much of the liver's gene-switching DNA is shared across species?</span></a>
+<a class="card" href="projects/coregulation.html"><strong>Gene co-regulation networks from single-cell data <i>&rarr;</i></strong><span>scRNA-seq &middot; WGCNA &middot; finding gene modules linked to symptoms</span></a>
+<a class="card" href="projects/rna-classification.html"><strong>Classifying RNA sequences with DNABERT <i>&rarr;</i></strong><span>Transformers &middot; why order in a sequence matters</span></a>
+<a class="card" href="projects/mlp-from-scratch.html"><strong>A neural network from scratch <i>&rarr;</i></strong><span>NumPy &middot; backpropagation written by hand, checked against PyTorch</span></a>
+
+<h3>Also</h3>
+<ul>
+  <li><strong>Causal gene regulation from paired scRNA-seq + scATAC-seq.</strong> Learning directed regulatory graphs that link transcription factors, enhancers and target genes.</li>
+  <li><strong>TuneDiMA.</strong> Pairing a chemistry-aware graph neural network with a diffusion protein model so that generated kinase structures stay chemically plausible.</li>
+  <li><strong>Chandipura virus transmission.</strong> SEIR-SEI models of a high-mortality virus endemic to India, testing how vector control changes outbreaks.</li>
+  <li><strong><a href="https://2023.igem.wiki/vitvellore">PETrify</a>, iGEM Gold Medal (2023).</strong> Engineering enzymes to break down PET plastic, spanning cloning, molecular docking and talking with experts about the problem.</li>
+  <li><strong><a href="https://github.com/ShailjaDhanuka/Bioinformatics_Algorithms">Bioinformatics algorithms</a>.</strong> Alignment, genome assembly, motif finding and hidden Markov models, implemented from first principles.</li>
+</ul>
+
+<h3>Industry</h3>
+<p class="meta">GlaxoSmithKline &middot; Biostatistics Programming Intern &middot; Bengaluru &middot; 2025</p>
+<p>I turned PK/PD clinical-trial data into FDA-ready datasets. It showed me how much health data already exists and how much work it takes to make it usable, which is why I now work with records and genomics in the All of Us Research Program.</p>
+
+<h2 id="building">Entrepreneurship &amp; building things</h2>
+<p>Coming from a business family, I learned early that a good idea is only half the job. The other half is whether it reaches the person who needs it, at a price and in a form they can use. In diagnostics, that's as much a product problem as a science problem, and I care about both.</p>
+<ul>
+  <li><strong>Centre for Social Entrepreneurship &amp; Development, VIT.</strong> Co-Secretary and Advisory Board, 2022&ndash;25. Worked with impact-driven startups, hosted founders as speakers, raised $1,500+ in sponsorships and mentored newer members.</li>
+  <li><strong>Student Council, VIT.</strong> Member Secretary, 2023&ndash;25. Coordinated 30+ clubs to run university-wide festivals and represented students to the administration.</li>
+  <li><strong>In high school</strong>, I helped arrange safe transport so girls could compete off campus. It was small, but it taught me that practical barriers decide who gets to take part.</li>
+</ul>
+
+<h2>Recognition</h2>
+<ul>
+  <li>K.C. Mahindra Scholarship for Post-Graduate Studies Abroad, 2025</li>
+  <li>Future Research Talent Award, Australian National University, 2024</li>
+  <li>iGEM Gold Medal and nomination for Best Sustainable Development Impact, 2023</li>
+  <li>VIT Merit Award, department topper three years running, 2022&ndash;25</li>
+</ul>
+
+<h2 id="contact">Say hello</h2>
+<p>I'm always glad to talk about single-cell methods, diagnostics, or health tools that work beyond the lab.</p>
+<p><a href="https://www.linkedin.com/in/shailjadhanuka">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="https://github.com/ShailjaDhanuka">GitHub</a></p>
+
+<hr>
+<footer>&copy; 2026 Shailja Dhanuka &middot; B.Tech Biotechnology, VIT &middot; M.S., Carnegie Mellon</footer>
+
+</main>
+</body>
+</html>

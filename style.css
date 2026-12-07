@@ -1,0 +1,44 @@
+:root{--paper:#F4F6F7;--ink:#1C2733;--soft:#55606B;--accent:#2E6B5E;--marigold:#D9A02B;--line:#DDE2E5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 24px 72px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.25}
+h1{font-size:2.2rem;margin:0 0 4px}
+h2{font-size:1.35rem;margin:56px 0 14px;color:var(--accent)}
+h3{font-size:1.08rem;margin:26px 0 4px}
+p{margin:0 0 14px}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--ink)}
+header{display:flex;gap:24px;align-items:center}
+header img{width:112px;height:112px;border-radius:50%;object-fit:cover;flex:none}
+.rule{width:48px;height:3px;background:var(--marigold);margin:10px 0 12px}
+.pron{font-size:.95rem;color:var(--soft)}
+.lede{font-size:1.1rem;margin-top:28px}
+.now{color:var(--soft);font-size:.95rem}
+.now b{color:var(--marigold);font-weight:600}
+nav{margin-top:22px;font-size:.95rem;display:flex;flex-wrap:wrap;gap:6px 18px}
+.meta{color:var(--soft);font-size:.92rem;margin:0 0 6px}
+ul{padding-left:20px;margin:0 0 14px}
+li{margin-bottom:8px}
+hr{border:0;border-top:1px solid var(--line);margin:56px 0 24px}
+footer{color:var(--soft);font-size:.9rem}
+
+/* project list */
+.card{display:block;text-decoration:none;color:inherit;border-top:1px solid var(--line);padding:16px 0}
+.card:last-of-type{border-bottom:1px solid var(--line)}
+.card strong{font-family:Georgia,serif;font-weight:normal;font-size:1.08rem;color:var(--accent)}
+.card span{display:block;color:var(--soft);font-size:.95rem}
+.card:hover strong{text-decoration:underline}
+.card i{font-style:normal;color:var(--marigold)}
+
+/* project pages */
+.back{font-size:.95rem}
+.tags{color:var(--soft);font-size:.9rem;margin:8px 0 24px}
+figure{margin:28px 0 8px}
+figure img{width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:4px}
+figcaption{font-size:.95rem;margin-top:10px}
+figcaption b{font-weight:600}
+.button{display:inline-block;margin-top:36px;padding:8px 16px;border:1px solid var(--accent);border-radius:4px;text-decoration:none}
+.button:hover{background:var(--accent);color:var(--paper)}
+
+@media (max-width:520px){header{flex-direction:column;align-items:flex-start}h1{font-size:1.9rem}}
